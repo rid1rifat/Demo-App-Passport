@@ -457,7 +457,7 @@ function shell(){
  $('header').innerHTML=`<div class="wrap bar"><button class="logo" data-act="home" aria-label="PassportOS"><svg viewBox="0 0 42 44" fill="none" aria-hidden="true"><rect x="2" y="5" width="31" height="36" rx="6" fill="#79dca9" transform="rotate(-10 16 22)"/><rect x="7" y="3" width="33" height="39" rx="6" fill="#00785c"/><g stroke="white" stroke-width="1.6"><circle cx="23.5" cy="19" r="9.2"/><ellipse cx="23.5" cy="19" rx="4.1" ry="9.2"/><path d="M14 19h19M18 34h11" stroke-linecap="round"/></g></svg><span>Passport<span>OS</span></span></button>
  <nav>${navs().map(([a,label])=>B(a,label,'','navbtn '+(a===page||page==='case'&&a==='drafts'?'active':''))).join('')}</nav>
  <div class="row headeract">${B('lang',t('English','বাংলা'),'globe','quiet') }${B('start',t('<span>আবেদন শুরু করুন</span><span>শুরু করুন</span>','<span>Start application</span><span>Start</span>'),'plus')}</div></div>`;
- $('foot').innerHTML=`<div class="wrap spread"><div><b>PassportOS</b> &nbsp;·&nbsp; ${t('স্বতন্ত্র ডেমো। এটি সরকারি ওয়েবসাইট নয়।','Independent demo. No government affiliation.')}</div><div class="row">${B('privacy',t('গোপনীয়তা','Privacy'),'','quiet')}${L('portal',t('সরকারি ই-পাসপোর্ট পোর্টাল','Official e-Passport portal'))}</div></div>`;
+ $('foot').innerHTML=`<div class="wrap spread"><div><b>PassportOS</b> &nbsp;·&nbsp; ${t('স্বতন্ত্র ডেমো। এটি সরকারি ওয়েবসাইট নয়।','Independent demo. No government affiliation.')}</div><div class="row">${B('privacy',t(' © Ridwan','Privacy'),'','quiet')}${L('portal',t('তথ্য সমৃদ্ধ সাইট ','Official e-Passport portal'))}</div></div>`;
 }
 function draw(top=true){
  shell();
